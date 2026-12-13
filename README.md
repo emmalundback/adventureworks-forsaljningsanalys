@@ -1,0 +1,2 @@
+# adventureworks-forsaljningsanalys
+SQL inlämningsuppgift
